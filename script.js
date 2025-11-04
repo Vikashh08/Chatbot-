@@ -43,8 +43,8 @@ function typeText(element, text, callback) {
 }
 
 
-
-const API_Url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyBbjFg4TcOvNAtzxjVC7ShHbHrYcqk8XkA";
+//Use you api key here
+const API_Url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key="useyourownkeyhere";
 
 let user = {
     message: null,
@@ -76,8 +76,8 @@ function speakText(text) {
     if (!isVoiceEnabled || !text) return;
 
     const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = "en-GB"; // You can change this (like "en-US", "hi-IN", etc.)
-    utterance.rate = 1.5;
+    utterance.lang = "en-US"; // You can change this (like "en-US", "hi-IN", etc.)
+    utterance.rate = 1;
     utterance.pitch = 1;
 
     if (selectedVoice) {
