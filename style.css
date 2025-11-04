@@ -1,0 +1,321 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background:linear-gradient(to right, #d3cce3, #e9e4f0);
+    
+}
+.chat-container{
+    width: 100%;
+    height: 80%;
+    background-color:rgba(57, 98, 110, 0.443);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 20px;
+    overflow: auto;
+}
+.user-chat-box{
+    width: 60%;
+    position: relative;
+    left: 40%;
+    display: flex;
+}
+.ai-chat-box{
+    width: 60%;
+    position: relative;
+}
+.user-chat-area{
+    width: 90%;
+    padding: 20px;
+    background-color: rgba(229, 229, 226, 0.945);
+    color: rgb(24, 21, 21);
+    border-radius: 40px 0px 40px 40px;
+    box-shadow: 2px 2px 10px black;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    
+}
+.ai-chat-area{
+    width: 90%;
+    padding: 20px;
+    background-color: rgba(224, 224, 209, 0.452);
+    position: relative;
+    left: 8%;
+    border-radius: 0px 40px 40px 40px;
+    box-shadow: 2px 2px 10px black;
+}
+#userImage{
+    position: absolute;
+    right: 0;
+    filter: drop-shadow(2px 2px 10px black);
+}
+#aiImage{
+    position: absolute;
+    left: 0;
+    right: 0;
+    filter: drop-shadow(2px 2px 10px black);
+}
+.prompt-area{
+    width: 100%;
+    height: 20%;
+    background-color:  rgba(57, 98, 110, 0.443);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+.prompt-area input{
+    width:50%;
+    height: 65px;
+    background-color: black;
+    outline: none;
+    border: none;
+    border-radius: 50px;
+    padding: 20px;
+    color: white;
+    font-size: 20px;
+}
+.prompt-area button{
+    width: 50px;
+    height:50px;
+    border-radius: 50%;
+    background-color: none;
+    border: none;
+    box-shadow: 2px 2px 10px rgba(146, 9, 237, 0.354);
+    cursor:pointer;
+    transition: all 0.3s;
+}
+.prompt-area button:hover{
+    background-color: rgba(130, 65, 208, 0.358);
+    
+}
+#toggle-voice {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  font-size: 20px;
+  background-color: rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+  box-shadow: 2px 2px 10px rgba(146, 9, 237, 0.354);
+  transition: background-color 0.3s;
+}
+
+#toggle-voice:hover {
+  background-color: rgba(130, 65, 208, 0.358);
+}
+
+/* From Uiverse.io by aaronross1 */ 
+.typing-indicator {
+    width: 60px;
+    height: 30px;
+    position: relative;
+    z-index: 4;
+  }
+  
+  .typing-circle {
+    width: 8px;
+    height: 8px;
+    position: absolute;
+    border-radius: 50%;
+    background-color: #2f2979;
+    left: 15%;
+    transform-origin: 50%;
+    animation: typing-circle7124 0.5s alternate infinite ease;
+  }
+  
+  @keyframes typing-circle7124 {
+    0% {
+      top: 20px;
+      height: 5px;
+      border-radius: 50px 50px 25px 25px;
+      transform: scaleX(1.7);
+    }
+  
+    40% {
+      height: 8px;
+      border-radius: 50%;
+      transform: scaleX(1);
+    }
+  
+    100% {
+      top: 0%;
+    }
+  }
+  
+  .typing-circle:nth-child(2) {
+    left: 45%;
+    animation-delay: 0.2s;
+  }
+  
+  .typing-circle:nth-child(3) {
+    left: auto;
+    right: 15%;
+    animation-delay: 0.3s;
+  }
+  
+  .typing-shadow {
+    width: 5px;
+    height: 4px;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.2);
+    position: absolute;
+    top: 30px;
+    transform-origin: 50%;
+    z-index: 3;
+    left: 15%;
+    filter: blur(1px);
+    animation: typing-shadow046 0.5s alternate infinite ease;
+  }
+  
+  @keyframes typing-shadow046 {
+    0% {
+      transform: scaleX(1);
+    }
+  
+    40% {
+      transform: scaleX(1);
+      opacity: 0.7;
+    }
+  
+    100% {
+      transform: scaleX(0.2);
+      opacity: 0.4;
+    }
+  }
+  
+  .typing-shadow:nth-child(4) {
+    left: 45%;
+    animation-delay: 0.2s;
+  }
+  
+  .typing-shadow:nth-child(5) {
+    left: auto;
+    right: 15%;
+    animation-delay: 0.3s;
+  }
+  .chooseimg{
+    width: 30%;
+  }
+  .choose{
+    width: 45px;
+    height: 45px;
+    border-radius: 30px;
+  }
+  #image{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  /* @media(max-width:600px){
+    .user-chat-box{
+      width: 80%;
+      left: 20%;
+    }
+    .user-chat-box{
+      width: 80%;
+    }
+
+  } */
+
+  #toggle-voice {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color: #cce4ea; /* Green = unmuted */
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+  
+  .voice-wrapper {
+    position: relative;
+    width: 60%;
+    height: 60%;
+  }
+  
+  #voice-icon {
+    width: 100%;
+    height: 100%;
+  }
+  
+  .cross-line {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: rgb(255, 0, 0);
+    transform: rotate(45deg);
+    transform-origin: center;
+    display: none;
+    border-radius: 2px;
+    box-shadow: 1px 1px 5px black;
+  }
+  
+  #toggle-voice.muted {
+    background-color: #f4433669; /* Red background for mute */
+  }
+  
+  #toggle-voice.muted .cross-line {
+    display: block;
+  }
+  
+  .input-wrapper {
+    position: relative;
+    width: 50%;
+  }
+  
+  .input-wrapper input {
+    width: 100%;
+    height: 65px;
+    background-color: rgb(255, 255, 255);
+    outline: none;
+    border: none;
+    border-radius: 50px;
+    padding: 20px 60px 20px 20px; /* Add right padding for button */
+    color: rgb(5, 0, 0);
+    font-size: 20px;
+  }
+  
+  .input-wrapper #stop-response {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+  }
+  
+  .input-wrapper #stop-response:hover {
+    background-color: rgba(255, 0, 0, 0.2);
+  }
+  
+  .input-wrapper #stop-response img {
+    width: 100%;
+  }
+  .logo{
+    color: #2f2979;
+    display: flex;
+    position: relative;
+
+  }
